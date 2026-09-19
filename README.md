@@ -1,10 +1,10 @@
 ## About
 
-Second-year Computer Science student at EPITA with a passion for Full-Stack Software Engineering. I enjoy designing scalable architectures, building secure backend services, developing modern web applications, and exploring new technologies. My projects focus on clean code, maintainability, and performance. Currently seeking a Full-Stack Software Engineering Internship (July–August 2026) to contribute to meaningful products while continuing to grow as an engineer.
+Third-year Computer Science student at EPITA with a passion for Full-Stack Software Engineering. I enjoy designing scalable architectures, building secure backend services, developing modern web applications, and exploring new technologies. My projects focus on clean code, maintainability, and performance. Currently seeking an 6 months End-of-Studies Internship as Full Stack Developer/AI Engineer (starting from Feb 2027) to contribute to meaningful products while continuing to grow as a professional.
 
 ## Interests
 
-My primary interests are backend engineering, distributed systems, software architecture, cloud computing, and operational security. I enjoy understanding how systems are designed, how services communicate at scale, and how engineering decisions impact performance, reliability, and maintainability.
+My primary interests are Backend Engineering, Distributed Architectures, LLM-integration, Agentic AI Orchestration. I enjoy understanding how systems are designed, how services communicate at scale, and how engineering decisions impact performance, reliability, and maintainability using modern efficient practices.
 
 I also have a growing interest in machine learning, particularly model training and deployment. Through academic projects, I have trained TensorFlow models and integrated them into production-like applications, gaining practical experience in the end-to-end machine learning workflow - from model development to deployment within software systems.
 
