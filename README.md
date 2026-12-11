@@ -1,6 +1,6 @@
 ## About
 
-Third-year Computer Science student at EPITA with a passion for Full-Stack Software Engineering. I enjoy designing scalable architectures, building secure backend services, developing modern web applications, and exploring new technologies. My projects focus on clean code, maintainability, and performance. Currently seeking an 6 months End-of-Studies Internship as Full Stack Developer/AI Engineer (starting from Feb 2027) to contribute to meaningful products while continuing to grow as a professional.
+Third-year Computer Science student at EPITA with a passion for Full-Stack Software Engineering. I enjoy designing scalable architectures, building secure backend services, developing modern web applications, and exploring new technologies. My projects focus on clean code, maintainability, and performance. Currently seeking an 6 months End-of-Studies Internship as Full Stack Developer (starting from Feb 2027) to contribute to meaningful products while continuing to grow as a professional.
 
 ## Interests
 
